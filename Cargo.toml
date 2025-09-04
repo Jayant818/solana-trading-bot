@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/poller"
+]
+
+
+[workspace.dependencies]
+dotenv = "0.15.0"
